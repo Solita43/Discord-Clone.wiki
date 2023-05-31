@@ -1,1 +1,1 @@
-![](<iframe width="560" height="315" src='https://dbdiagram.io/embed/64766d0f7764f72fcf214da4'> </iframe>)
+![](https://dbdiagram.io/embed/64766d0f7764f72fcf214da4)
