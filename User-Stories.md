@@ -17,7 +17,7 @@
     * I would like to be able to enter my email and password on a clearly laid out form.
     * Upon logging in I would like to be directed to my list of private messages.
     * I would like the website to log me in upon successful completion of the form.
-  * When I enter invalid data on the log-up form I would like the website to inform me of the validations I failed to pass.
+  * When I enter invalid data on the log-in form I would like the website to inform me of the validations I failed to pass.
 
 ### Demo User
 
